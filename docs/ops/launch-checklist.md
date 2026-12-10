@@ -50,7 +50,9 @@ in a chat log.
       removed features — `Spotify__ClientId`, `Spotify__ClientSecret`,
       `Spotify__RedirectUri`, and the legacy `Jwt__*` block. No code reads
       the Spotify ones; verify `Jwt__Secret` is unread before removing it.
-      The deploy workflow no longer re-injects the Spotify pair.
+      The deploy workflow no longer re-injects the Spotify pair. Keep the
+      Spotify ones if Spotify returns on the Business tier — see
+      [spotify-business-tier-checklist.md](./spotify-business-tier-checklist.md).
 
 ## Supabase (hosted)
 
